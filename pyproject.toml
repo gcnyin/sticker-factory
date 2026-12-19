@@ -1,0 +1,17 @@
+[project]
+name = "sticker-factory"
+version = "0.1.0"
+description = "从人物立绘批量生成表情包"
+requires-python = ">=3.10"
+dependencies = ["pillow>=11", "pyyaml>=6"]
+
+[project.scripts]
+sticker = "sticker.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.11,<0.12"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+module-name = "sticker"

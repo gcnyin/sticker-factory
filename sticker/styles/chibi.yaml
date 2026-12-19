@@ -1,0 +1,11 @@
+name: 日系Q版
+proportion: 二头身
+composition: 正面半身为主
+outline: 深棕色粗轮廓
+coloring: 赛璐璐平涂，单层阴影
+background: transparent
+padding: 0.08
+constraints:
+  - 保持母图的头身比、脸型、眼睛画法、配色和线条粗细
+  - 保留原有配饰，禁止新增服装和无关道具
+  - 无文字、无水印、无背景装饰

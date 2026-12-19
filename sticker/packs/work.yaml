@@ -1,0 +1,6 @@
+- {id: "019", name: 收到, expression: 自信眨眼, pose: 右手敬礼, effects: 金色小星星, text: 收到！}
+- {id: "020", name: 正在摸鱼, expression: 心虚偷笑, pose: 双手抱着一条小鱼, effects: 两个气泡, text: 正在摸鱼}
+- {id: "021", name: 马上就好, expression: 紧张抿嘴, pose: 低头快速敲键盘, effects: 汗珠和速度线, text: 马上就好}
+- {id: "022", name: 下班啦, expression: 闭眼欢笑, pose: 高举双臂庆祝, effects: 彩色纸屑, text: 下班啦！}
+- {id: "023", name: 不想上班, expression: 无精打采黑眼圈, pose: 趴在桌面上, effects: 灰色小乌云, text: 不想上班}
+- {id: "024", name: 在忙, expression: 严肃专注, pose: 怀抱一摞文件, effects: 速度线, text: 在忙}
